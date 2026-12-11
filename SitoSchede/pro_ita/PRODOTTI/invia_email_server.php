@@ -25,8 +25,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 $destinatario = filter_input(INPUT_POST, 'to', FILTER_SANITIZE_EMAIL);
-$percorso_file = filter_input(INPUT_POST, 'path', FILTER_SANITIZE_STRING);
-$nome_file = filter_input(INPUT_POST, 'filename', FILTER_SANITIZE_STRING);
+$percorso_file = isset($_POST['path']) ? trim((string)$_POST['path']) : '';
+$nome_file = isset($_POST['filename']) ? basename(trim((string)$_POST['filename'])) : '';
 
 // Validazione dell'indirizzo email
 if (!$destinatario || !filter_var($destinatario, FILTER_VALIDATE_EMAIL)) {
@@ -34,16 +34,31 @@ if (!$destinatario || !filter_var($destinatario, FILTER_VALIDATE_EMAIL)) {
 }
 
 // Validazione dei percorsi
-if (empty($percorso_file) || empty($nome_file)) {
+if ($percorso_file === '' || $nome_file === '') {
     return_error('Percorso del file o nome del file mancante.');
 }
 
-// CONTROLLO DI SICUREZZA FONDAMENTALE: verifica che il file esista sul server
-if (!file_exists($percorso_file)) {
-    // Logga l'errore per il debug lato server se necessario
-    // error_log("Tentativo di invio file non trovato: " . $percorso_file);
+// CONTROLLO DI SICUREZZA: consente solo file PDF reali dentro le cartelle autorizzate
+$allowed_dirs = [
+    realpath('/var/www/html/SitoSchede/pro_ita/PRODOTTI'),
+    realpath('/var/www/html/SitoSchede/SDS'),
+];
+$real_file_path = realpath($percorso_file);
+if ($real_file_path === false || !is_file($real_file_path)) {
     return_error('Il file richiesto non è stato trovato sul server.');
 }
+
+$is_allowed = false;
+foreach ($allowed_dirs as $base_dir) {
+    if ($base_dir !== false && strpos($real_file_path, $base_dir . DIRECTORY_SEPARATOR) === 0) {
+        $is_allowed = true;
+        break;
+    }
+}
+if (!$is_allowed || strtolower(pathinfo($real_file_path, PATHINFO_EXTENSION)) !== 'pdf') {
+    return_error('Accesso negato: è consentito inviare solo schede PDF autorizzate.');
+}
+$percorso_file = $real_file_path;
 
 // --- 2. PREPARAZIONE ED ESECUZIONE DELLO SCRIPT PYTHON ---
 
