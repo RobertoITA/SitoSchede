@@ -220576,3 +220576,55 @@ Traceback (most recent call last):
   File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
     import pdfplumber
 ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "/var/www/html/SitoSchede/pro_ita/PRODOTTI/estrai_prodotti.py", line 2, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
